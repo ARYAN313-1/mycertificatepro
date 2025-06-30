@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Preview Certificate</title>
+  </head>
+  <body>
+    <h2>Certificate Preview</h2>
+    <img
+      src="{{ image_url }}"
+      alt="Certificate Preview"
+      width="80%"
+    /><br /><br />
+    <a href="{{ url_for('download', filename=filename) }}">
+      <button>Download Certificate</button>
+    </a>
+  </body>
+</html>
